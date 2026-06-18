@@ -1,8 +1,8 @@
 :root {
-    --uleam-green: #1B5E20;
-    --uleam-green-dark: #0D3B0F;
-    --uleam-green-light: #4CAF50;
-    --uleam-red: #C62828;
+    --uleam-green: #9E1B1B;       /* El Rojo Principal de las letras del logo ULEAM */
+    --uleam-green-dark: #660F0F;  /* Un Rojo más oscuro para el degradado elegante */
+    --uleam-green-light: #C62828; /* Un Rojo vivo para cuando pasas el mouse (Hover) */
+    --uleam-red: #1B5E20;         /* Dejamos el verde aquí por si lo necesitas de contraste */
     --uleam-white: #FFFFFF;
 }
 

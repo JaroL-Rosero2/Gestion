@@ -25,7 +25,7 @@
       --message-debug-icon: url(../img/icon-debug-dark.svg);
       --message-info-bg: #265895;
       --message-info-icon: url(../img/icon-info-dark.svg);
-      --message-success-bg: #006b1b;
+      --message-success-bg: #570808;
       --message-success-icon: url(../img/icon-yes-dark.svg);
       --message-warning-bg: #583305;
       --message-warning-icon: url(../img/icon-alert-dark.svg);
@@ -70,7 +70,7 @@ html[data-theme="dark"] {
     --message-debug-icon: url(../img/icon-debug-dark.svg);
     --message-info-bg: #265895;
     --message-info-icon: url(../img/icon-info-dark.svg);
-    --message-success-bg: #006b1b;
+    --message-success-bg: #570808;
     --message-success-icon: url(../img/icon-yes-dark.svg);
     --message-warning-bg: #583305;
     --message-warning-icon: url(../img/icon-alert-dark.svg);
